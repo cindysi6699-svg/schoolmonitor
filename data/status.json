@@ -1,10 +1,10 @@
 {
   "target_label": "2027/28",
-  "updated_at": "2026-12-28T10:28:39+08:00",
+  "updated_at": "2026-12-29T12:28:40+08:00",
   "counts": {
-    "open": 8,
+    "open": 7,
     "closed": 9,
-    "manual": 2
+    "manual": 3
   },
   "schools": [
     {
@@ -36,21 +36,6 @@
       "last_open": "10-04",
       "opened_at": "2026-09-16",
       "pages_checked": 0
-    },
-    {
-      "name": "香港神託會培基書院",
-      "district": "沙田區",
-      "band": "1C–1B",
-      "gender": "男女",
-      "fee": "$30,900",
-      "curriculum": "DSE ＋ IAL",
-      "status": "open",
-      "source": "https://www.spkc.edu.hk/",
-      "home": "https://www.spkc.edu.hk/",
-      "evidence": "2027/28 + 中一 + application — …arning without walls (lewowa) s1 admission application 2027/28 中一入學申請 about spkc school life pooikeinians admission spkc diary spkc diary dec 2026…",
-      "last_open": "10-20",
-      "opened_at": "2026-10-30",
-      "pages_checked": 1
     },
     {
       "name": "聖保羅男女中學",
@@ -155,6 +140,21 @@
       "evidence": "網站抓取失敗，請自行查看",
       "last_open": "10-06",
       "opened_at": null,
+      "pages_checked": 0
+    },
+    {
+      "name": "香港神託會培基書院",
+      "district": "沙田區",
+      "band": "1C–1B",
+      "gender": "男女",
+      "fee": "$30,900",
+      "curriculum": "DSE ＋ IAL",
+      "status": "manual",
+      "source": "https://www.spkc.edu.hk/",
+      "home": "https://www.spkc.edu.hk/",
+      "evidence": "網站抓取失敗，請自行查看",
+      "last_open": "10-20",
+      "opened_at": "2026-10-30",
       "pages_checked": 0
     },
     {
